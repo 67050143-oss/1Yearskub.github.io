@@ -1,0 +1,23 @@
+/* ===== FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Baloo+2:wght@500;700&display=swap');
+
+/* ===== GLOBAL ===== */
+body {
+    font-family: 'Itim', cursive;
+}
+
+/* หัวข้อ */
+h1, h2, h3, h4, h5, .title {
+    font-family: 'Baloo 2', cursive;
+}
+
+/* ปุ่ม */
+button, .btn {
+    font-family: 'Baloo 2', cursive;
+    border-radius: 30px;
+}
+
+/* textarea / input */
+textarea, input {
+    font-family: 'Itim', cursive;
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Our Anniversary 💕</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+/* ===== GLOBAL ===== */
+body {
+    font-family: 'Itim', cursive;
+    background: linear-gradient(180deg, #ffeef3, #fff7fa);
+    min-height: 100vh;
+}
+
+/* Back button */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: #ff9bb3;
+    color: white;
+    border-radius: 25px;
+    padding: 8px 18px;
+    text-decoration: none;
+    font-family: 'Baloo 2', cursive;
+}
+
+/* Title */
+.title {
+    font-family: 'Baloo 2', cursive;
+}
+
+/* Box card */
+.box-card {
+    background: white;
+    border-radius: 25px;
+    padding: 40px;
+    width: 220px;
+    height: 220px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(255, 182, 193, 0.35);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.box-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 25px 45px rgba(255, 105, 180, 0.45);
+}
+
+/* Icon */
+.box-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    transition: transform 0.4s;
+}
+
+.box-card:hover .box-icon {
+    transform: rotate(-10deg) scale(1.2);
+}
+
+/* Hint text */
+.hint {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+    color: #ff69b4;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.box-card:hover .hint {
+    opacity: 1;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Back -->
+<a href="javascript:history.back()" class="back-btn">← Back</a>
+
+<div class="container text-center py-5">
+
+    <h1 class="title mb-2">Our Anniversary 💕</h1>
+    <p class="text-muted mb-5">
+        เว็บไก่ๆ กากๆ 
+    </p>
+
+    <div class="d-flex justify-content-center gap-4 flex-wrap">
+
+        <!-- Box 1 -->
+        <div class="box-card" onclick="location.href='box1.html'">
+            <div class="box-icon">🎬</div>
+            <h4 class="title">Box 1</h4>
+            <div class="hint">ให้คะแนนแฟนนอน 100/100 คะแนน</div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="box-card" onclick="location.href='box2.html'">
+            <div class="box-icon">💌</div>
+            <h4 class="title">Box 2</h4>
+            <div class="hint">มีไรให้อ่าน✨</div>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="box-card" onclick="location.href='password.html'">
+            <div class="box-icon">🔐</div>
+            <h4 class="title">Box 3</h4>
+            <div class="hint">แบร่🤍</div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
